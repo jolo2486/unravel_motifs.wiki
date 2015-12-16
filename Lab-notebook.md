@@ -1,8 +1,8 @@
 # Information gathering
 We start off by gathering information to figure out exactly what is asked of us. We need to know a few things to continue.
 * What are the regions before and after the translation start site named (5'UTR is the region before)?
-* How do we get the first intron?
-* Are we using the complete human genome 66232 genes or should we only work with part of it and if so, what part?
+* How do we get the first intron of a gene?
+* Are we using the complete human genome of 66232 genes or should we only work with part of it and if so, what part?
 * What tool should we use for gathering the genes and in what format?
 
 As an answer to the last question I suggest [Ensembl's BioMart](http://www.ensembl.org/biomart/). Is the following query enough then?
