@@ -1,5 +1,6 @@
 # Information gathering
 20151216
+
 We start off by gathering information to figure out exactly what is asked of us. We need to know a few things to continue.
 * What are the regions before and after the translation start site named (5'UTR is the region before)?
 * How do we get the first intron of a gene?
