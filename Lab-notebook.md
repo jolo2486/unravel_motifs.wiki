@@ -1,5 +1,5 @@
 # Information gathering
-Date: 20151216
+Date: 20151216/15:30
 
 We start off by gathering information to figure out exactly what is asked of us. We need to know a few things to continue.
 * What are the regions before and after the translation start site named (5'UTR is the region before)?
@@ -12,3 +12,11 @@ As an answer to the last question I suggest [Ensembl's BioMart](http://www.ensem
 [Query](http://www.ensembl.org/biomart/martview/739377de71b73a84dbdfd9baea6b2b07?VIRTUALSCHEMANAME=default&ATTRIBUTES=hsapiens_gene_ensembl.default.sequences.ensembl_gene_id|hsapiens_gene_ensembl.default.sequences.ensembl_transcript_id|hsapiens_gene_ensembl.default.sequences.5utr&FILTERS=&VISIBLEPANEL=attributepanel)
 
 A suggestion is that we find what we need by digging through biomart by their website and then we find out how we get this via SQL instead. When we have answered the above questions and found exactly what gene data we need to get we figure out how to automate this using python. Everything should be reproducible from beginning to end.
+
+# Preparing sequences
+Date: 20151216/17:26
+While we figure out the information gathering part we also need to figure out exactly how we need to prepare the sequences for logo creation. As suggested we will use [Weblogo](http://weblogo.threeplusone.com/manual.html) to create the sequence logo. This is implemented in [Biopython](http://biopython.org/DIST/docs/tutorial/Tutorial.html) as the function weblogo(). However this function acts on a motif objects created using Bio.motifs. Maybe there's other ways of using weblogo from python. From the [weblogo web interface](http://weblogo.berkeley.edu/logo.cgi) it seems you start with an multiple sequence alignment in FASTA format. 
+* Do we create an alignment from a selection of human genes?
+* Do we use muscle or blast?
+
+Experimenting with MUSCLE I tried aligning the 2449 sequences of [homo_sapiens_ch21.fa]( unravel_motifs/tests/homo_sapiens_ch21.fa) retrieved from querying [Ensembl's BioMart](http://www.ensembl.org/biomart/) with [this](http://www.ensembl.org/biomart/martview/739377de71b73a84dbdfd9baea6b2b07?VIRTUALSCHEMANAME=default&ATTRIBUTES=hsapiens_gene_ensembl.default.sequences.ensembl_gene_id|hsapiens_gene_ensembl.default.sequences.ensembl_transcript_id|hsapiens_gene_ensembl.default.sequences.5utr&FILTERS=hsapiens_gene_ensembl.default.filters.chromosome_name."21"&VISIBLEPANEL=resultspanel) . I let it run for 10 minutes getting to about 5% on one of the computers in csc computer halls. This seems to be taking a long time. This might be a lot quicker with blast.
