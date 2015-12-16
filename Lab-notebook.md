@@ -1,5 +1,5 @@
 # Information gathering
-By: jolo2486 
+By: jolo2486  
 Date: 20151216/15:30
 
 We start off by gathering information to figure out exactly what is asked of us. We need to know a few things to continue.
@@ -15,7 +15,7 @@ As an answer to the last question I suggest [Ensembl's BioMart](http://www.ensem
 A suggestion is that we find what we need by digging through biomart by their website and then we find out how we get this via SQL instead. When we have answered the above questions and found exactly what gene data we need to get we figure out how to automate this using python. Everything should be reproducible from beginning to end.
 
 # Preparing sequences
-By: jolo2486 
+By: jolo2486  
 Date: 20151216/17:50
 
 While we figure out the information gathering part we also need to figure out exactly how we need to prepare the sequences for logo creation. As suggested we will use [Weblogo](http://weblogo.threeplusone.com/manual.html) to create the sequence logo. This is implemented in [Biopython](http://biopython.org/DIST/docs/tutorial/Tutorial.html) as the function weblogo(). However this function acts on a motif objects created using Bio.motifs. Maybe there's other ways of using weblogo from python. From the [weblogo web interface](http://weblogo.berkeley.edu/logo.cgi) it seems you start with an multiple sequence alignment in FASTA format. 
