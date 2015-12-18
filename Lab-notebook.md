@@ -50,3 +50,14 @@ After we have got the right sequences we need to cut out the parts we are intere
 (1) 15 nucleotides upstream to 15 nucleotides downstream the start site of coding sequences.    
 (2) 15 nucleotides upstream to 15 nucleotides downstream from the start of the first intron.     
 Number 2 should obviously be done on each GENE and not on each transcript since we have several transcripts per gene. Once we have the prepared sequences ready (all of the same length, about 33 nucleotides) we can just put these in a FASTA-file and that would work as an alignment (e.g all start sites will be aligned since they all start after 10 nucleotides etc). There is therefore no need to use software such as CLUSTALW or MUSCLE.
+
+# Using Git and sequence logos
+By: deepchocolate  
+Date: 20151219/15:15  
+
+We spent some time figuring out how to use git properly and writing the following sequence of commands does the work:  
+git add <file(s)>  
+git commit -m "message"  
+git push <link to repository>  
+
+We continued and created our first sequence logo using genes in chromosome 1 of the human genome.
