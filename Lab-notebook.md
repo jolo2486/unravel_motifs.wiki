@@ -33,3 +33,11 @@ Questions to consider:
 * How many nucletides upstream should we use?
 * How much of the human genome should be used?
 * How to find the first intron (when such exists) in a gene.
+
+# Preparing sequences
+By: jolo2486  
+Date: 20151218/11:05
+
+## Answering some previous questions
+* How much of the human genome should be used?
+- As much as possible.
