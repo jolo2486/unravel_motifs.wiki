@@ -61,3 +61,7 @@ git commit -m "message"
 git push <link to repository>  
 
 We continued and created our first sequence logo using genes in chromosome 1 of the human genome.
+
+![Sequence logo of genes in chromosome 1 of the human genome](https://github.com/jolo2486/unravel_motifs/blob/master/results/2015-12-18/human_chromosome_1_genes_ATG_aligned.png)
+
+For this logo we used 10 nucleotides up- and downstream of the start codon (ATG). The logo was generated in the flat file format where ATG was replaced with "---" (positions 0,1,2 on the x-axis) to increase the visibility of the other letters.
