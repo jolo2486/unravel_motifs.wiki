@@ -39,9 +39,9 @@ By: jolo2486
 Date: 20151218/11:05
 
 ### Answering some previous questions
-* How much of the human genome should be used?  
+* How much of the human genome should be used?    
 As much as possible. We will aim at using all of it.
-* How many nucleotides upstream/downstream of the start site should we use?
+* How many nucleotides upstream/downstream of the start site should we use?  
 About 15 nucleotides should suffice.
-* How do we get the introns?
+* How do we get the introns?  
 We take the difference of unspliced transcript and exon sequences. Exon sequences include UTR:s so this should only leave introns. We achieve this by either writing a python script that actually work directly on the FASTA-files by deleting the exons from the unspliced transcripts (ineffective) or by getting the coordinates for all the exon start and ends and getting the first intron by querying biomart for the first intron using this information (probably more effective but we need to figure out how to do this).
