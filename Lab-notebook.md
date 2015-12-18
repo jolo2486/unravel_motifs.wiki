@@ -38,7 +38,7 @@ Questions to consider:
 By: jolo2486  
 Date: 20151218/11:05
 
-## Answering some previous questions
+### Answering some previous questions
 * How much of the human genome should be used?  
 As much as possible. We will aim at using all of it.
 * How many nucleotides upstream/downstream of the start site should we use?
