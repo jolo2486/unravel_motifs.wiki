@@ -28,8 +28,7 @@ Experimenting with MUSCLE I tried aligning the 2449 sequences of [homo_sapiens_c
 By: deepchocolate  
 Date: 20151217/17:52
 
-We figured out how to collect coding sequences including a number of nucleotides upstream from the start codon by querying [Ensembl's BioMart] with [this] (http://www.ensembl.org/biomart/martview/29a03ea31a465e1e97715743e8faadc0?VIRTUALSCHEMANAME=default&ATTRIBUTES=hsapiens_gene_ensembl.default.sequences.ensembl_gene_id|hsapiens_gene_ensembl.default.sequences.start_position|hsapiens_gene_ensembl.default.sequences.end_position|hsapiens_gene_ensembl.default.sequences.coding|hsapiens_gene_ensembl.default.sequences.downstream_flank."10"|hsapiens_gene_ensembl.default.sequences.upstream_flank."10"&FILTERS=hsapiens_gene_ensembl.default.filters.chromosome_name."1"&VISIBLEPANEL=resultspanel) (this query only includes genes on chromosome 1).
-
+We figured out how to collect coding sequences including a number of nucleotides upstream from the start codon by querying [Ensembl's BioMart] with [this](http://www.ensembl.org/biomart/martview29a03ea31a465e1e97715743e8faadc0?VIRTUALSCHEMANAME=default&ATTRIBUTES=hsapiens_gene_ensembl.default.sequences.ensembl_gene_id|hsapiens_gene_ensembl.default.sequences.start_position|hsapiens_gene_ensembl.default.sequences.end_position|hsapiens_gene_ensembl.default.sequences.coding|hsapiens_gene_ensembl.default.sequences.upstream_flank."10"&FILTERS=hsapiens_gene_ensembl.default.filters.chromosome_name."1"&VISIBLEPANEL=resultspanel)
 Questions to consider:
 * How many nucletides upstream should we use?
 * How much of the human genome should be used?
