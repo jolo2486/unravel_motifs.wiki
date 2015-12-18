@@ -45,3 +45,8 @@ As much as possible. We will aim at using all of it.
 About 15 nucleotides should suffice.
 * How do we get the introns?  
 We take the difference of unspliced transcript and exon sequences. Exon sequences include UTR:s so this should only leave introns. We achieve this by either writing a python script that actually work directly on the FASTA-files by deleting the exons from the unspliced transcripts (ineffective) or by getting the coordinates for all the exon start and ends and getting the first intron by querying biomart for the first intron using this information (probably more effective but we need to figure out how to do this).
+* How do we align the sequences once we got them?
+After we have got the right sequences we need to cut out the parts we are interested in (i.e 15 nucleotides us/ds from start etc). A better way would be to include this in the query to biomart. Basicly, if we could just query biomart for:
+1. 15 nucleotides upstream to 15 nucleotides downstream the start site of coding sequences.
+2. 15 nucleotides upstream to 15 nucleotides downstream from the start of the first intron.  
+Number 2 should obviously be done on each GENE and not on each transcript since we have several transcripts per gene.
