@@ -65,3 +65,13 @@ We continued and created our first sequence logo using genes in chromosome 1 of 
 ![Sequence logo of genes in chromosome 1 of the human genome](https://github.com/jolo2486/unravel_motifs/blob/master/results/2015-12-18/human_chromosome_1_genes_ATG_aligned.png)
 
 For this logo we used 10 nucleotides up- and downstream of the start codon (ATG). The logo was generated in the flat file format where ATG was replaced with "---" (positions 0,1,2 on the x-axis) to increase the visibility of the other letters.
+
+# Experimenting with sequences comparison
+By: jolo2486
+Date: 20151222/21:06
+
+I have added a few testfiles to /tests. We must figure out how the gene information in the files from Biomart is actually structured.  
+
+The files ending with *part1.fa is constricted to **Transcript ID:s** (ENST00000008440, ENST00000072644) and the ones ending with *part2.fa is constricted to **Gene ID:s** (ENSG00000010072, ENSG00000058799). The purpose of these files is that they are short and quick to work with when trying to figure out how to filter out the introns from the genes (transcripts?). Again, the main idea is to try and build a script to extract introns from two (or more if needed) input files, one being the exon sequences that are to be subtracted from a file of (?).  
+
+My hypothesis was that the files starting with exonseq* would contain just the exons and thus selecting (in a text editor) part (or all) of an exon and searching for this in the other files would reveal hits and one could from that draw conclusions of which files to use in the filter script. The unexpected (to me) result of this was that I got a lot of sequences in the exons that I did not find anywhere in the other files.
