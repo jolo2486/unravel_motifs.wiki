@@ -83,3 +83,22 @@ The main questions we need to answer at the moment are:
 The answer to the first of these two might be that it doesn't matter. Since we are looking at the part before the first intron we are always looking at the end of the first exon no matter if we are doing it per gene or per transcript (we just get a lot of duplicates). The problem with this is when we are looking at the part after the end of the intron. If we do this per transcript we should get different sequences since the exon directly after the first intron might not be used in some transcripts.
 
 This all again boils down to interpreting the question and figureing out what definitions of gene/transcript/intron/exon/etc.. that is used in the course and at Biomart.
+
+# Experimenting with sequences comparison
+By: jolo2486
+Date: 20151223/00:34
+
+The last issue might awkwardly have been due to linebreaks being in the search queries (copied from exons) that wasn't in the same place in the transcripts and therefore did not generate hits.
+
+# Retrieving introns
+By: jolo2486
+Date: 20151223/00:36
+
+Suggested method for retrieval of introns. We need to test this with a small part of the genome to test speed as it might be very ineffective with the whole genome. Just using coordinates would still be better but it is tedious getting to know biomart well enough for this.  
+Using unspliced gene, exon sequences and biopython:  
+
+* Fetch each gene sequence as a string (using record.seq)
+* Split this string using a re object with all exons with the gene id of the gene.
+
+The re object should match exon1 OR exon2 OR exon3 OR... . This way we should get a list with the introns in the right order of appearance in the gene. It should therefore be easy enough to check for the first one in the non empty lists. In doing this we should also (preferably when using re in the split) include up to 15 chars of any kind before and after each intron.
+
