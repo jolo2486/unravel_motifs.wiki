@@ -76,9 +76,9 @@ The files ending with *part1.fa is constricted to Transcript ID:s (ENST000000084
 
 My hypothesis was that the files starting with exonseq* would contain just the exons and thus selecting (in a text editor) part (or all) of an exon and searching for this in the other files would reveal hits and one could from that draw conclusions of which files to use in the filter script. The unexpected (to me) result of this was that I got a lot of sequences in the exons that I did not find anywhere in the other files.  
 
-The main questions we need to answer at the moment are:
-*When we are asked for the region before and after the first intron, are they referring (with intron) to a sequence per gene or per transcript (pre-mRNA)?
-*What attributes should we give biomart to get one gene/transcript that includes exons and what attributes should we give it to retrieve exactly those exons?
+The main questions we need to answer at the moment are:  
+* When we are asked for the region before and after the first intron, are they referring (with intron) to a sequence per gene or per transcript (pre-mRNA)?  
+* What attributes should we give biomart to get one gene/transcript that includes exons and what attributes should we give it to retrieve exactly those exons?
 
 The answer to the first of these two might be that it doesn't matter. Since we are looking at the part before the first intron we are always looking at the end of the first exon no matter if we are doing it per gene or per transcript (we just get a lot of duplicates). The problem with this is when we are looking at the part after the end of the intron. If we do this per transcript we should get different sequences since the exon directly after the first intron might not be used in some transcripts.
 
