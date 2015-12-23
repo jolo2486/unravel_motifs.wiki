@@ -110,4 +110,4 @@ I wrote a program [intronfilter.py](https://github.com/jolo2486/unravel_motifs/b
 
 Running the script like such: ./intronfilter gene_2Gid.fa exons_2Gid.fa
 
-One would expect to only get start and end positions but most of the exons are not even found within the gene. This might again just be due to faulty code.
+One would expect to only get start and end positions but most of the exons are not even found within the gene. This might again just be due to faulty code or it might be that we should use the transcripts instead of the genes.
