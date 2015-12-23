@@ -102,3 +102,12 @@ Using unspliced gene, exon sequences and biopython:
 
 The re object should match exon1 OR exon2 OR exon3 OR... . This way we should get a list with the introns in the right order of appearance in the gene. It should therefore be easy enough to check for the first one in the non empty lists. In doing this we should also (preferably when using re in the split) include up to 15 chars of any kind before and after each intron.
 
+# Retrieving introns
+By: jolo2486
+Date: 20151223/17:10
+
+I wrote a program [intronfilter.py](https://github.com/jolo2486/unravel_motifs/blob/master/bin/intronfilter.py) that is supposed to just print out start and end positions of all exons in a gene. To test this we use two short example files ([exons_2Gid.fa](https://github.com/jolo2486/unravel_motifs/blob/master/tests/exons_2Gid.fa), [genes_2Gid.fa](https://github.com/jolo2486/unravel_motifs/blob/master/tests/genes_2Gid.fa)) containing two example genes and the exons with respective gene id.
+
+Running the script like such: ./intronfilter gene_2Gid.fa exons_2Gid.fa
+
+One would expect to only get start and end positions but most of the exons are not even found within the gene. This might again just be due to faulty code.
