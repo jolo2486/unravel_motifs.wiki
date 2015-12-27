@@ -120,4 +120,10 @@ I wrote a Python program [cutseq.py](https://github.com/jolo2486/unravel_motifs/
 
 As an example the file [homo_sapiens_ch1_genes_upstream15.fa](https://github.com/jolo2486/unravel_motifs/blob/master/tests/homo_sapiens_ch1_genes_upstream15.fa) contains 42 nucleotide gene sequences from human chromosome 1 including 15 nucleotides upstream of the start codon. The output from running...  
 ./cutseq.py -n ATG -p 16 -l 33 -r -o ../tests/hs_ch1_sequences.fa ../tests/homo_sapiens_ch1_genes_upstream15.fa  
+OR  
+./cutseq.py -n ATG -p 16 -s 1 -e 33 -r -o ../tests/hs_ch1_sequences.fa ../tests/homo_sapiens_ch1_genes_upstream15.fa  
 ...is found in [hs_ch1_sequences.fa](https://github.com/jolo2486/unravel_motifs/blob/master/tests/hs_ch1_sequences.fa) where the start codon "ATG" has been replaced with "---". Option -l specifies in this case that the length to cut is 33 (from the first nucleotide) and that ATG (given by -n) starts at position 16 (given by -p). Option -r generates a report of how many sequences that were included as some might be erroneous or shorter than the desired length. Note that if another sequence than ATG resides at position 16, it will not be replaced by "---".
+
+Questions to consider:  
+- Should this program also be able to create the sequence logo or is that better to handle separately?
+- Currently the -p option (position of sequence to omit) is not relative to options -s and -e that enables you to specify start and and end of the sequence to extract. Specifying -p as relative to -s might be preferable, eg if -s is 3 and -p is 10 then the sequence to omit starts at 13 and not 10.
