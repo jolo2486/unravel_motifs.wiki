@@ -111,3 +111,13 @@ I wrote a program [intronfilter.py](https://github.com/jolo2486/unravel_motifs/b
 Running the script like such: ./intronfilter gene_2Gid.fa exons_2Gid.fa
 
 One would expect to only get start and end positions but most of the exons are not even found within the gene. This might again just be due to faulty code or it might be that we should use the transcripts instead of the genes.
+
+# Formatting sequences for logo creation  
+By: deepchocolate  
+Date: 20151227/18:21  
+
+I wrote a Python program [cutseq.py](https://github.com/jolo2486/unravel_motifs/blob/master/bin/cutseq.py) that takes a number sequences as input (from files or stdin) and outputs one subsequence of desired length per input sequence. For the purpose of creating sequence logo it is useful to be able to omit certain nucleotide sequence such as "ATG" when creating a logo where sequence are aligned on such a site. This is due to that the frequency of that sequence is so high that it becomes difficult to interpret the logo.
+
+As an example the file [homo_sapiens_ch1_genes_upstream15.fa](https://github.com/jolo2486/unravel_motifs/blob/master/tests/homo_sapiens_ch1_genes_upstream15.fa) contains 42 nucleotide gene sequences from human chromosome 1 including 15 nucleotides upstream of the start codon. The output from running...  
+./cutseq.py -n ATG -p 16 -l 33 -r ../tests/homo_sapiens_ch1_genes_upstream15.fa  
+...is found in [hs_ch1_sequences.fa](https://github.com/jolo2486/unravel_motifs/blob/master/tests/hs_ch1_sequences.fa) where the start codon "ATG" has been replaced with "---".
