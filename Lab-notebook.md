@@ -67,7 +67,7 @@ We continued and created our first sequence logo using genes in chromosome 1 of 
 For this logo we used 10 nucleotides up- and downstream of the start codon (ATG). The logo was generated in the flat file format where ATG was replaced with "---" (positions 0,1,2 on the x-axis) to increase the visibility of the other letters.
 
 # Experimenting with sequences comparison
-By: jolo2486
+By: jolo2486  
 Date: 20151222/21:06
 
 I have added a few testfiles to /tests. We must figure out how the gene information in the files from Biomart is actually structured.  
@@ -85,13 +85,13 @@ The answer to the first of these two might be that it doesn't matter. Since we a
 This all again boils down to interpreting the question and figureing out what definitions of gene/transcript/intron/exon/etc.. that is used in the course and at Biomart.
 
 # Experimenting with sequences comparison
-By: jolo2486
+By: jolo2486  
 Date: 20151223/00:34
 
 The last issue might awkwardly have been due to linebreaks being in the search queries (copied from exons) that wasn't in the same place in the transcripts and therefore did not generate hits.
 
 # Retrieving introns
-By: jolo2486
+By: jolo2486  
 Date: 20151223/00:36
 
 Suggested method for retrieval of introns. We need to test this with a small part of the genome to test speed as it might be very ineffective with the whole genome. Just using coordinates would still be better but it is tedious getting to know biomart well enough for this.  
@@ -103,7 +103,7 @@ Using unspliced gene, exon sequences and biopython:
 The re object should match exon1 OR exon2 OR exon3 OR... . This way we should get a list with the introns in the right order of appearance in the gene. It should therefore be easy enough to check for the first one in the non empty lists. In doing this we should also (preferably when using re in the split) include up to 15 chars of any kind before and after each intron.
 
 # Retrieving introns
-By: jolo2486
+By: jolo2486  
 Date: 20151223/17:10
 
 I wrote a program [intronfilter.py](https://github.com/jolo2486/unravel_motifs/blob/master/bin/intronfilter.py) that is supposed to just print out start and end positions of all exons in a gene. To test this we use two short example files ([exons_2Gid.fa](https://github.com/jolo2486/unravel_motifs/blob/master/tests/exons_2Gid.fa), [genes_2Gid.fa](https://github.com/jolo2486/unravel_motifs/blob/master/tests/genes_2Gid.fa)) containing two example genes and the exons with respective gene id.
