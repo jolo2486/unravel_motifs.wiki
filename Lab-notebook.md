@@ -56,9 +56,9 @@ By: deepchocolate
 Date: 20151219/15:15  
 
 We spent some time figuring out how to use git properly and writing the following sequence of commands does the work:  
-git add <file(s)>  
+git add file(s)  
 git commit -m "message"  
-git push <link to repository>  
+git push link to repository  
 
 We continued and created our first sequence logo using genes in chromosome 1 of the human genome.
 
@@ -127,3 +127,11 @@ OR
 Questions to consider:  
 - Should this program also be able to create the sequence logo or is that better to handle separately?
 - Currently the -p option (position of sequence to omit) is not relative to options -s and -e that enables you to specify start and and end of the sequence to extract. Specifying -p as relative to -s might be preferable, eg if -s is 3 and -p is 10 then the sequence to omit starts at 13 and not 10.
+
+# Retrieving introns continued
+By: deepchocolate  
+Date: 20151230/23:37
+
+To provide a view of how sequences are provided by Ensembl BioMart the unspliced gene with identifier ENSG00000132128 was downloaded together with its transcripts, exons and UTRs. One program was written to align sequences using a string search in python using each subsequence. Introns were then defined as the complement to the union of all exons. The result can be viewed in [plain text](https://github.com/jolo2486/unravel_motifs/blob/master/results/2015-12-30/str_alignment.txt) and as a [FASTA formatted file] (https://github.com/jolo2486/unravel_motifs/blob/master/results/2015-12-30/str_alignment.fa) that can be opened in a program such as seaview. Note that a few transcripts were excluded and as exons were included by their transcript identifier, all exons were not included and thus a few introns were missed.
+
+The second program took the unspliced gene and its exons and instead used the exon positions available in BioMart. This result is available in a [FASTA file] (https://github.com/jolo2486/unravel_motifs/blob/master/results/2015-12-30/coord_alignment.fa) and is in line with the result above, but in this case all exons were included. 12 exon regions were found on the gene giving 11 introns.
