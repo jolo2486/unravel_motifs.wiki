@@ -135,3 +135,9 @@ Date: 20151230/23:37
 To provide a view of how sequences are provided by Ensembl BioMart the unspliced gene with identifier ENSG00000132128 was downloaded together with its transcripts, exons and UTRs. [One program] (https://github.com/jolo2486/unravel_motifs/blob/master/bin/align.py) was written to align sequences using a string search in python using each subsequence. Introns were then defined as the complement to the union of all exons. The result can be viewed in [plain text](https://github.com/jolo2486/unravel_motifs/blob/master/results/2015-12-30/str_alignment.txt) and as a [FASTA formatted file] (https://github.com/jolo2486/unravel_motifs/blob/master/results/2015-12-30/str_alignment.fa) that can be opened in a program such as seaview. Note that a few transcripts were excluded and as exons were included by their transcript identifier, all exons were not included and thus a few introns were missed.
 
 [The second program] (https://github.com/jolo2486/unravel_motifs/blob/master/bin/complement.py) took the unspliced gene and its exons and instead used the exon positions available in BioMart. This result is available in a [FASTA file] (https://github.com/jolo2486/unravel_motifs/blob/master/results/2015-12-30/coord_alignment.fa) and is in line with the result above, but in this case all exons were included. 12 exon regions were found on the gene giving 11 introns.
+
+# Logo creation
+By: jolo2486   
+Date: 20160102/23:18  
+
+I added a python script [createlogo.py](https://github.com/jolo2486/unravel_motifs/blob/master/bin/createlogo.py) for logo creation that uses the Berkeley weblogo system. It reads one or several alignment file(s) in flat format (i.e the sequences (of the same length) listed on each line in a plain text file without names) and outputs a sequence logo in png format.
