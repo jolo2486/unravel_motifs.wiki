@@ -14,3 +14,5 @@ This is the home of executable scripts.
 This is the home our result files such as graphs and diagrams.
 ### /data
 This is the home of data files such as, in our case mostly FASTA files or other genomic data files.
+### /doc
+This is the home of all documentation such as the final report.
