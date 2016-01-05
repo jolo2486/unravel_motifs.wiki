@@ -141,3 +141,11 @@ By: jolo2486
 Date: 20160102/23:18  
 
 I added a python script [createlogo.py](https://github.com/jolo2486/unravel_motifs/blob/master/bin/createlogo.py) for logo creation that uses the Berkeley weblogo system. It reads one or several alignment file(s) in flat format (i.e the sequences (of the same length) listed on each line in a plain text file without names) and outputs a sequence logo in png format.
+
+# Finishing up, and the report
+By: jolo2486   
+Date: 20160105/17:20
+
+After having worked together all weekend we only have some finishing touches to add. As we are short of time we decided to skip the idea of producing a completely reproducible report. We have instead settled with adding a runscript named [run.sh](https://github.com/jolo2486/unravel_motifs/blob/master/bin/run.sh). Having downloaded the three fasta files of gene data (Queries found [here](https://github.com/jolo2486/unravel_motifs/blob/master/data/human_genome_biomart_sequence_links.txt), changed the variables in the scipt to match the three fasta files and run this script from bin, it will produce the logos.
+
+I am also almost finished with the report, left to add are details about the processing of the sequences and brief conclusions about two of the logos.
