@@ -149,3 +149,11 @@ Date: 20160105/17:20
 After having worked together all weekend we only have some finishing touches to add. As we are short of time we decided to skip the idea of producing a completely reproducible report. We have instead settled with adding a runscript named [run.sh](https://github.com/jolo2486/unravel_motifs/blob/master/bin/run.sh). Having downloaded the three fasta files of gene data (Queries found [here](https://github.com/jolo2486/unravel_motifs/blob/master/data/human_genome_biomart_sequence_links.txt), changed the variables in the scipt to match the three fasta files and run this script from bin, it will produce the logos.
 
 I am also almost finished with the report, left to add are details about the processing of the sequences and brief conclusions about two of the logos.
+
+# Finishing up, runfile  
+By: jolo2486   
+Date: 20160111/15:16  
+
+I just finished up some touches to the [runfile](https://github.com/jolo2486/unravel_motifs/blob/master/bin/run.sh). This should now be working if you follow the instructions on the main wiki-page (also included in run.sh).
+Andreas will finish up the last touches to the report.
+
