@@ -25,4 +25,5 @@ This is the home of all documentation such as the final report.
 * Run this script: unravel_motifs/bin/run.sh
 * Results will be created in unravel_motifs/results/output
 
-### Note: Biomart seems to have some issues regarding URL queries like this. This has unfortunately come to our attention very late in the project so to fix it we recommend that, in events of the script not working, you type in the queries manually at Biomart as they are described in human_genome_biomart_sequence_links.txt.
+### Note:  
+Biomart seems to have some issues regarding URL queries like this. This has unfortunately come to our attention very late in the project so to fix it we recommend that, in events of the script not working, you type in the queries manually at Biomart as they are described in human_genome_biomart_sequence_links.txt.
